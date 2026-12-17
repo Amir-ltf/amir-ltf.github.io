@@ -9,6 +9,15 @@
   <link rel="icon" type="image/svg+xml" href="./assets/al-logo.svg">
   <link rel="stylesheet" href="./styles.css">
   <script defer src="./site.js"></script>
+  <style>
+    .resume-sheet p{margin:.5em 0}
+    .stores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5em 1.2em;margin-top:.7em}
+    .stores a{display:block;font-weight:700;text-decoration:none}
+    .stores a:hover{text-decoration:underline}
+    .stores span{display:block;color:var(--muted);font: .85rem/1.5 Mono,monospace}
+    @media screen and (max-width:560px){.stores{grid-template-columns:1fr}.resume-sheet h1{font-size:clamp(1.65rem,7vw,2rem)}}
+    @media print{@page{margin:14mm}.resume-sheet{line-height:1.35;color:#17141e}.stores{gap:4pt 12pt}.stores span{color:#333;font-size:9pt;display:inline;margin-left:5pt}.resume-sheet a{color:#142f40}.resume-sheet h1{margin-bottom:6pt}.resume-sheet p{margin:4pt 0}.resume-sheet section{margin-top:9pt;padding-top:7pt}}
+  </style>
 </head>
 <body class="resume-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -21,19 +30,31 @@
     <header class="resume-heading">
       <img src="./assets/al-logo.svg" width="58" height="58" alt="">
       <p class="eyebrow">E-commerce Specialist · Frontend &amp; Odoo Developer</p>
-      <h1>Amirhossein Lotfalizadeh</h1><p><a href="mailto:lotfalizadehamirhossein@gmail.com">lotfalizadehamirhossein@gmail.com</a> · <a href="https://github.com/Amir-ltf">github.com/Amir-ltf</a></p>
-      <p>Frontend developer at Oskar General Trading LLC with experience building Odoo storefronts, developing a B2B platform frontend independently, and administering it after launch.</p>
+      <h1>Amirhossein Lotfalizadeh</h1><p><a href="mailto:lotfalizadehamirhossein@gmail.com">lotfalizadehamirhossein@gmail.com</a> · <a href="https://github.com/Amir-ltf">github.com/Amir-ltf</a> · <a href="https://amir-ltf.github.io/">amir-ltf.github.io</a></p>
     </header>
 
     <section aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
       <h3>Oskar General Trading LLC</h3>
       <p class="resume-role">Frontend &amp; Odoo Development · Current</p>
-      <ul>
-        <li>Independently built the full <a href="https://oskarb2b.com/">Oskar B2B</a> frontend using AI-assisted development (vibe coding).</li>
-        <li>Serve as the sole primary administrator of Oskar B2B, a wholesale electronics platform.</li>
-        <li>Designed Odoo storefront frontends for <a href="https://greenlion.net/">Green Lion</a>, <a href="https://porodo.net/">Porodo</a>, <a href="https://powerology.me/">Powerology</a>, <a href="https://www.lepresso.com/">LePresso</a>, <a href="https://levelobrand.com/">Levelo</a>, <a href="https://blueon.ae/">BlueOn</a>, and <a href="https://liveon.ae/">LiveOn</a>.</li>
-      </ul>
+      <p><strong>Oskar B2B · <a href="https://oskarb2b.com/">oskarb2b.com</a></strong></p>
+      <p>Independently built the entire frontend for Oskar’s wholesale electronics platform using AI-assisted development. I now manage the platform as its sole primary administrator.</p>
+      <h3>Odoo storefronts</h3>
+      <p>I designed the customer-facing storefronts for seven Oskar brands, from coffee equipment to consumer electronics.</p>
+      <div class="stores">
+        <a href="https://www.greenlion.net/">Green Lion <span>greenlion.net</span></a>
+        <a href="https://www.porodo.net/">Porodo <span>porodo.net</span></a>
+        <a href="https://www.powerology.me/">Powerology <span>powerology.me</span></a>
+        <a href="https://www.lepresso.com/">LePresso <span>lepresso.com</span></a>
+        <a href="https://www.levelobrand.com/">Levelo <span>levelobrand.com</span></a>
+        <a href="https://www.blueon.ae/">BlueOn <span>blueon.ae</span></a>
+        <a href="https://www.liveon.ae/">LiveOn <span>liveon.ae</span></a>
+      </div>
+    </section>
+    <section aria-labelledby="project-title">
+      <h2 id="project-title">Personal project</h2>
+      <h3><a href="https://amir-ltf.github.io/">Interactive portfolio</a> · <a href="https://github.com/Amir-ltf/amir-ltf.github.io">Source on GitHub</a></h3>
+      <p>Built a responsive portfolio with JavaScript and Three.js. Scroll position controls a branching brand map and a 3D shopping cart that collects skills. A reduced-motion mode keeps the content accessible without animation.</p>
     </section>
 
     <section aria-labelledby="education-title">
@@ -49,4 +70,3 @@
   </main>
 </body>
 </html>
-
